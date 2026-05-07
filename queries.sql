@@ -16,7 +16,6 @@ LIMIT 10;
 SELECT ROUND(SUM(sales), 2) AS total_revenue
 FROM orders;
 
-
 -- Total Profit
 
 SELECT ROUND(SUM(profit), 2) AS total_profit
@@ -44,7 +43,6 @@ FROM orders
 GROUP BY customer_name
 ORDER BY revenue DESC
 LIMIT 5;
-
 
 -- Regional Sales Performance
 
