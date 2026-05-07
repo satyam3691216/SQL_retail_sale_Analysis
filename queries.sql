@@ -64,3 +64,11 @@ FROM orders
 GROUP BY category
 ORDER BY total_sales DESC;
 
+
+-- Monthly Sales Trend
+
+SELECT MONTH(order_date) AS month,
+       ROUND(SUM(sales), 2) AS monthly_sales
+FROM orders
+GROUP BY month
+ORDER BY month;
