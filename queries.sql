@@ -10,3 +10,20 @@ SELECT * FROM orders LIMIT 10;
 SELECT *
 FROM orders
 LIMIT 10;
+
+-- Total Revenue
+
+SELECT ROUND(SUM(sales), 2) AS total_revenue
+FROM orders;
+
+
+-- Total Profit
+
+SELECT ROUND(SUM(profit), 2) AS total_profit
+FROM orders;
+
+
+-- Total Orders
+
+SELECT COUNT(*) AS total_orders
+FROM orders;
